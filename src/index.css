@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", serif;
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+  --color-brand-bg: #F7F7F5;
+  --color-brand-card: #FFFFFF;
+  --color-brand-overlay: #0A0A0A;
+}
+
+body {
+  background-color: #F7F7F5;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  color: #0a0a0a;
+  overflow-x: hidden;
+}
+
+/* Hide mobile scrollbar */
+::-webkit-scrollbar {
+  display: none;
+}
+
+/* Smooth scroll integration support */
+html.lenis, html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overflow: clip;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-scrolling iframe {
+  pointer-events: none;
+}

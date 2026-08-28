@@ -1,0 +1,6 @@
+{
+  "name": "Crow Finance and Realty",
+  "description": "Comprehensive financial solutions for commercial real estate across the United States. Sourcing and structuring debt, equity, and mineral acquisitions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
