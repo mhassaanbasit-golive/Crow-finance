@@ -202,7 +202,7 @@ export default function ChatWidget() {
             animate={{ opacity: 1, scale: 1, y: 0 }}
             exit={{ opacity: 0, scale: 0.85, y: 10 }}
             transition={{ delay: 1.2, duration: 0.4, ease: [0.23, 1, 0.32, 1] }}
-            className="fixed bottom-18 right-6 bg-white text-black border border-gray-100 shadow-[0_8px_32px_rgba(0,0,0,0.08)] px-4 py-2 rounded-[16px] z-[50] font-sans text-[11px] font-semibold flex items-center gap-2 select-none"
+            className="fixed bottom-18 left-6 bg-white text-black border border-gray-100 shadow-[0_8px_32px_rgba(0,0,0,0.08)] px-4 py-2 rounded-[16px] z-[50] font-sans text-[11px] font-semibold flex items-center gap-2 select-none"
           >
             {/* Tiny pulsing indicator */}
             <span className="relative flex h-2 w-2">
@@ -221,7 +221,7 @@ export default function ChatWidget() {
               <X className="w-3 h-3" />
             </button>
             {/* Downward triangle/arrow for tooltip */}
-            <div className="absolute bottom-[-6px] right-8 w-3 h-3 bg-white border-r border-b border-gray-100 rotate-45" />
+            <div className="absolute bottom-[-6px] left-8 w-3 h-3 bg-white border-l border-b border-gray-100 rotate-45" />
           </motion.div>
         )}
       </AnimatePresence>
@@ -233,7 +233,7 @@ export default function ChatWidget() {
           setIsOpen(true);
           setShowHiPopup(false);
         }}
-        className="fixed bottom-6 right-6 flex items-center justify-center gap-2 bg-white text-black shadow-[0_4px_12px_rgba(0,0,0,0.12)] rounded-full w-[125px] h-[36px] hover:scale-105 transition-transform duration-300 ease-out cursor-pointer z-[50] border border-gray-100 font-sans"
+        className="fixed bottom-6 left-6 flex items-center justify-center gap-2 bg-white text-black shadow-[0_4px_12px_rgba(0,0,0,0.12)] rounded-full w-[125px] h-[36px] hover:scale-105 transition-transform duration-300 ease-out cursor-pointer z-[50] border border-gray-100 font-sans"
       >
         <MessageSquare className="w-3.5 h-3.5 text-black" />
         <span className="text-[11px] font-semibold tracking-wide text-neutral-800">AI Advisor</span>
@@ -252,7 +252,7 @@ export default function ChatWidget() {
           >
             {/* Top Header */}
             <div className="relative border-b border-gray-100/60 shrink-0">
-              <div className="text-center py-[40px] px-6 select-none">
+              <div className="text-center py-[40px] px-20 select-none">
                 <span className="font-sans text-sm font-semibold tracking-[0.25em] text-black">
                   CROW FINANCE AND REALTY
                 </span>
